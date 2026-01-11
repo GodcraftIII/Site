@@ -1,0 +1,181 @@
+html {
+    font-size: 16px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000; /* fond principal */
+}
+
+
+header, nav, main, footer {  
+margin: 0 auto;  
+max-width: 900px;  
+padding: 20px; 
+}  
+h1 {  
+color: #080808;  
+margin-top: 0.5em; 
+text-align: center; 
+font-family: 'Inter', sans-serif;
+font-size: 2em; 
+}  
+h2 {  
+color: #f1f2f7;  
+margin-top: 0.5em; 
+text-align: center;
+font-size: 2.5rem;
+font-family: 'Inter', sans-serif;
+}  
+a {  
+color: #eb0e0ed2;  
+text-decoration: none;  
+transition: color 0.2s;  
+}  
+a:hover {  
+color: #161616;  
+text-decoration: underline;  
+}  
+ul, ol {  
+color: #f8f7f7d2;   
+list-style-position: inside;
+padding-left: 0;
+text-align: center;
+font-size: 1.25rem;
+font-family: 'Inter', sans-serif;
+font-weight: 500;
+}  
+
+img {  
+max-width: 100%;  
+border-radius: 30px;  
+box-shadow: 0 2px 40px rgba(150, 148, 147, 0.08);  
+}  
+figure {  
+margin: 1rem ;  
+text-align: center; 
+font-weight: 500;
+
+} 
+figcaption {  
+font-size: 2rem;  
+color: #f3efef;  
+font-family: 'Inter', sans-serif;
+}  
+ 
+@media (max-width: 600px) {  
+
+
+
+
+} 
+.Logo {
+    width: 80px;
+}
+
+.top-bar {
+    height: 100px;              /* hauteur de la barre */
+    background-color: #c70b0b; /* couleur différente */
+    display: flex;
+    align-items: center;          /* aligne verticalement */
+    justify-content: space-between;
+    padding-left : 50px;
+    padding-right: 30px;
+
+}
+
+.btn {
+    color: white;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+}
+
+.btn:hover {
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Style de base du menu */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #333;
+  display: flex;
+}
+
+/* Style des items du menu */
+.menu > li {
+  position: relative; /* Nécessaire pour positionner le sous-menu */
+  margin-right: 20px;
+}
+
+/* Style des liens dans le menu */
+.menu a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Couleur au survol */
+.menu a:hover {
+  background-color: #555;
+}
+
+/* Sous-menu caché par défaut */
+.sous-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* juste en dessous du parent */
+  left: 0;
+  background-color: #444;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 150px;
+}
+
+/* Items du sous-menu */
+.sous-menu li a {
+  padding: 10px;
+  color: white;
+}
+
+/* Affiche le sous-menu au survol du parent */
+.menu > li:hover .sous-menu {
+  display: block;
+}
+
+/* Effet au survol des items du sous-menu */
+.sous-menu li a:hover {
+  background-color: #666;
+}
